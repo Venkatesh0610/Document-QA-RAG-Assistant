@@ -1,0 +1,1729 @@
+================================================================================
+ACME TECHNOLOGIES
+EMPLOYEE HANDBOOK, POLICIES, BENEFITS & WORKPLACE GUIDELINES
+================================================================================
+
+Document Version: 2026.1
+Effective Date: January 1, 2026
+Document Owner: Human Resources Department
+Classification: Internal Employee Information
+
+================================================================================
+TABLE OF CONTENTS
+================================================================================
+
+1. COMPANY OVERVIEW
+2. EMPLOYMENT CLASSIFICATIONS
+3. WORKING HOURS AND ATTENDANCE
+4. REMOTE WORK AND HYBRID WORK
+5. OFFICE LOCATIONS AND WORKSPACE
+6. LEAVE AND TIME-OFF
+7. PUBLIC HOLIDAYS
+8. PARENTAL AND CAREGIVER BENEFITS
+9. HEALTH INSURANCE
+10. DENTAL, VISION AND WELLNESS
+11. EMPLOYEE ASSISTANCE PROGRAM
+12. CAFETERIA AND MEAL BENEFITS
+13. TRAVEL AND BUSINESS EXPENSES
+14. HOME OFFICE AND EQUIPMENT
+15. TECHNOLOGY AND IT ASSETS
+16. INFORMATION SECURITY
+17. PASSWORD AND AUTHENTICATION POLICY
+18. DATA CLASSIFICATION
+19. CLOUD STORAGE POLICY
+20. SOFTWARE INSTALLATION
+21. PERSONAL DEVICES AND BYOD
+22. COMMUNICATION AND COLLABORATION
+23. EMAIL AND MESSAGING
+24. PROFESSIONAL DEVELOPMENT
+25. TRAINING AND CERTIFICATIONS
+26. PERFORMANCE MANAGEMENT
+27. PROMOTION AND CAREER DEVELOPMENT
+28. COMPENSATION AND PAYROLL
+29. BONUS AND INCENTIVE PROGRAMS
+30. EMPLOYEE REFERRAL PROGRAM
+31. RECRUITMENT AND INTERNAL MOBILITY
+32. CODE OF CONDUCT
+33. WORKPLACE RESPECT
+34. ANTI-HARASSMENT POLICY
+35. DIVERSITY AND INCLUSION
+36. HEALTH AND SAFETY
+37. EMERGENCY PROCEDURES
+38. OFFICE ACCESS AND SECURITY
+39. VISITOR POLICY
+40. BUSINESS CONTINUITY
+41. EXPENSE REIMBURSEMENT
+42. PROCUREMENT
+43. COMPANY CREDIT CARDS
+44. BUSINESS TRAVEL
+45. INTERNATIONAL TRAVEL
+46. CLIENT-SITE WORK
+47. CONFIDENTIALITY
+48. INTELLECTUAL PROPERTY
+49. SOCIAL MEDIA
+50. REMOTE WORK SECURITY
+51. INCIDENT REPORTING
+52. PRIVACY
+53. EMPLOYEE RECORDS
+54. RESIGNATION AND NOTICE PERIOD
+55. OFFBOARDING
+56. RETURN OF COMPANY PROPERTY
+57. FINAL PAYMENTS
+
+
+================================================================================
+1. COMPANY OVERVIEW
+================================================================================
+
+1.1 About ACME Technologies
+
+ACME Technologies is a global technology organization providing software
+engineering, cloud infrastructure, artificial intelligence, analytics,
+cybersecurity, consulting, and digital transformation services.
+
+The company operates engineering centers, client delivery offices, research
+facilities, and administrative offices across multiple countries.
+
+ACME employees may work with internal teams, external customers, strategic
+partners, and third-party vendors.
+
+1.2 Company Values
+
+ACME promotes customer focus, innovation, accountability, collaboration,
+integrity, inclusion, continuous learning, and responsible technology use.
+
+Employees are expected to act professionally when representing ACME, whether
+they are working from an office, from home, from a client location, or while
+traveling for business.
+
+1.3 Employee Responsibility
+
+Every employee is responsible for understanding the policies applicable to
+their role. Managers are responsible for communicating relevant requirements
+to their teams and ensuring appropriate operational coverage.
+
+Questions about employment policies should be directed to Human Resources.
+
+
+================================================================================
+2. EMPLOYMENT CLASSIFICATIONS
+================================================================================
+
+2.1 Full-Time Employees
+
+Full-time employees are normally scheduled to work the standard hours defined
+for their country and department. Full-time employees are generally eligible
+for company benefits subject to the requirements of individual benefit plans.
+
+2.2 Part-Time Employees
+
+Part-time employees work fewer hours than the standard full-time schedule.
+Eligibility for specific benefits may depend on local regulations and plan
+requirements.
+
+2.3 Contractors
+
+Contractors and temporary workers may have different working conditions and
+benefit eligibility. Contract terms and applicable agreements determine their
+responsibilities.
+
+2.4 Interns
+
+Interns participate in structured learning and work programs. Internship
+benefits, working hours, and leave eligibility are defined by the applicable
+internship agreement.
+
+
+================================================================================
+3. WORKING HOURS AND ATTENDANCE
+================================================================================
+
+3.1 Standard Working Hours
+
+Standard working hours vary by country, department, and business function.
+Employees should follow the schedule communicated by their manager.
+
+Most corporate teams operate during normal business hours from Monday through
+Friday.
+
+3.2 Core Collaboration Hours
+
+Certain teams may establish core collaboration hours during which employees
+are expected to be available for meetings and important team activities.
+
+Managers should communicate team-specific collaboration windows.
+
+3.3 Attendance
+
+Employees are expected to maintain reliable attendance and communicate
+planned or unexpected absences to their manager.
+
+Repeated unexplained absences may be addressed through the company's
+performance and employee relations processes.
+
+3.4 Flexible Scheduling
+
+Some teams allow employees to adjust their daily start and end times.
+Flexible schedules require manager approval and must not negatively affect
+customer commitments or team coverage.
+
+3.5 Time Zone Requirements
+
+Employees supporting international teams may be required to attend meetings
+outside their normal local working hours. Managers should make reasonable
+efforts to distribute inconvenient meeting times fairly across team members.
+
+
+================================================================================
+4. REMOTE WORK AND HYBRID WORK
+================================================================================
+
+4.1 General Remote Work Allowance
+
+Eligible full-time employees may work remotely for up to two days per
+calendar week.
+
+Remote work must be coordinated with the employee's direct manager to ensure
+adequate team coverage.
+
+4.2 Hybrid Work Expectations
+
+Employees assigned to hybrid teams are expected to attend the office on
+designated collaboration days.
+
+Team-specific office attendance requirements may differ depending on customer
+requirements, security restrictions, and business needs.
+
+4.3 Temporary Remote Work
+
+Employees may request temporary remote work when circumstances such as home
+repairs, family emergencies, or short-term personal situations make normal
+office attendance difficult.
+
+Temporary remote arrangements require manager approval.
+
+4.4 Extended Remote Work
+
+Remote work lasting more than two consecutive weeks requires written approval
+from the employee's Department Head and Human Resources.
+
+Approval may depend on business requirements, employee performance, tax
+implications, employment laws, and data-security requirements.
+
+4.5 International Remote Work
+
+Employees may not work from another country without prior written approval.
+
+International remote work requires approval from both the Department Head and
+Human Resources.
+
+Employees must comply with applicable immigration, employment, tax, data
+protection, and local legal requirements.
+
+4.6 Remote Work During Travel
+
+Employees traveling for personal reasons should not assume that they can
+perform normal company work from another country.
+
+Personal travel and international remote work are separate activities.
+
+4.7 Remote Work Equipment
+
+Employees approved for remote work may receive company equipment based on
+role requirements.
+
+Equipment may include laptops, monitors, docking stations, keyboards,
+headsets, and other approved peripherals.
+
+4.8 Remote Work Stipend
+
+Eligible employees who complete 90 days of employment may receive a
+one-time remote-work setup allowance of up to $500.
+
+The allowance may be used for an ergonomic chair, monitor, keyboard, mouse,
+or other approved home-office equipment.
+
+9.4 Equipment Ownership
+
+Equipment purchased directly by ACME remains company property.
+
+Employees must return company-owned equipment when requested or when their
+employment ends.
+
+
+================================================================================
+5. OFFICE LOCATIONS AND WORKSPACE
+================================================================================
+
+5.1 Office Access
+
+Employees must use their assigned access badges when entering company
+facilities.
+
+Badges must not be shared with other employees or visitors.
+
+5.2 Assigned Workstations
+
+Some employees have assigned desks while others use shared or hoteling
+workspaces.
+
+Employees should leave shared workstations clean after use.
+
+5.3 Meeting Rooms
+
+Meeting rooms should be reserved through the company's room-booking system.
+
+Employees should cancel unused reservations so that other employees can use
+the space.
+
+5.4 Quiet Areas
+
+Designated quiet areas are intended for focused work and should not be used
+for extended meetings or group discussions.
+
+5.5 Restricted Areas
+
+Server rooms, hardware laboratories, network rooms, and other restricted
+areas require appropriate authorization.
+
+Food and drinks are prohibited in designated hardware testing areas unless
+specifically authorized.
+
+
+================================================================================
+6. LEAVE AND TIME-OFF
+================================================================================
+
+6.1 Paid Time Off
+
+Eligible full-time employees accrue 15 days of paid time off per calendar
+year.
+
+Leave balances may be prorated for employees who join during the year.
+
+6.2 Standard Leave Requests
+
+Leave of one or two days should normally be submitted at least two business
+days in advance.
+
+Leave lasting three or more consecutive days should normally be requested at
+least two weeks in advance.
+
+6.3 Leave Approval
+
+Submitting a leave request does not automatically guarantee approval.
+
+Managers consider team coverage, customer commitments, project deadlines, and
+other operational requirements.
+
+6.4 Emergency Leave
+
+When advance notice is impossible because of an emergency, employees should
+notify their manager as soon as reasonably possible.
+
+The absence must also be recorded in the HR portal.
+
+6.5 Sick Leave
+
+Employees who become unexpectedly ill should notify their manager according
+to team procedures.
+
+For sick leave exceeding three consecutive business days, a medical
+certificate from a licensed practitioner may be required subject to local
+law.
+
+6.6 Unplanned Absence
+
+Employees should not simply stop attending work without communication.
+
+Unplanned absences should be reported through the manager and HR process.
+
+6.7 Carryover
+
+Unused leave carryover depends on local law and the employee's applicable
+employment terms.
+
+6.8 Leave During Notice Period
+
+Leave requested during a resignation notice period may require additional
+manager approval depending on business requirements.
+
+
+================================================================================
+7. PUBLIC HOLIDAYS
+================================================================================
+
+7.1 Holiday Calendar
+
+Public holidays vary by country and location.
+
+Employees should refer to the official local holiday calendar published by
+Human Resources.
+
+7.2 Client Holidays
+
+Employees assigned to customer projects may follow certain customer-specific
+working calendars while remaining subject to ACME employment requirements.
+
+7.3 Holiday Changes
+
+Holiday schedules may be updated when local government authorities announce
+changes.
+
+
+================================================================================
+8. PARENTAL AND CAREGIVER BENEFITS
+================================================================================
+
+8.1 Primary Caregiver Leave
+
+Primary caregivers are eligible for up to 12 weeks of fully paid parental
+leave following birth, adoption, or foster placement of a child.
+
+8.2 Secondary Caregiver Leave
+
+Secondary caregivers are eligible for up to 4 weeks of fully paid parental
+leave.
+
+8.3 Timing
+
+Parental leave should generally be used within the first 12 months following
+the qualifying event.
+
+8.4 Caregiver Leave
+
+Additional caregiver leave may be available under local law or company
+programs.
+
+Employees should contact Human Resources for country-specific requirements.
+
+8.5 Documentation
+
+Employees may need to provide appropriate documentation to HR to establish
+eligibility for parental or caregiver benefits.
+
+
+================================================================================
+9. HEALTH INSURANCE
+================================================================================
+
+9.1 Eligibility
+
+Comprehensive health insurance coverage begins on the first calendar day of
+employment for eligible full-time employees.
+
+9.2 Dependents
+
+The standard plan covers eligible employees, lawful spouses, and unmarried
+dependent children under age 26.
+
+Dependent eligibility may vary by local plan.
+
+9.3 Medical Coverage
+
+Covered services may include inpatient care, outpatient consultations,
+diagnostic laboratory work, and prescription medications.
+
+9.4 Preauthorization
+
+Certain medical procedures may require preauthorization from the insurance
+provider.
+
+Employees should review plan documentation before scheduling major
+procedures.
+
+9.5 Insurance Cards
+
+Employees can access digital insurance cards through the benefits portal.
+
+9.6 Changes in Dependents
+
+Marriage, divorce, birth, adoption, or other qualifying events should be
+reported to HR within the applicable enrollment window.
+
+
+================================================================================
+10. DENTAL, VISION AND WELLNESS
+================================================================================
+
+10.1 Dental Coverage
+
+Preventive dental examinations and cleanings are covered at 100% under the
+standard dental plan.
+
+Major procedures such as orthodontics and root canals may be co-funded at
+70%, subject to plan limits.
+
+10.2 Vision Coverage
+
+Employees may claim up to $250 per year for eligible prescription eyeglasses
+or contact lenses.
+
+10.3 Fitness Allowance
+
+Employees may claim up to $50 per month for eligible fitness subscriptions,
+gym memberships, or organized sports leagues.
+
+10.4 Expense Claims
+
+Fitness claims should normally be submitted quarterly through the expense
+reporting platform.
+
+Proof of payment is required.
+
+10.5 Wellness Programs
+
+ACME may provide wellness workshops, health assessments, fitness events, and
+other voluntary wellness activities throughout the year.
+
+
+================================================================================
+11. EMPLOYEE ASSISTANCE PROGRAM
+================================================================================
+
+11.1 Counseling
+
+Employees are eligible for six confidential counseling sessions per year
+through the Employee Assistance Program.
+
+11.2 Confidentiality
+
+Participation in counseling services is confidential.
+
+Managers do not receive details about an employee's counseling sessions.
+
+11.3 Family Support
+
+Certain EAP services may also provide resources for family and dependent
+support.
+
+11.4 Access
+
+Employees can access the EAP through the benefits portal or the designated
+provider contact information.
+
+
+================================================================================
+12. CAFETERIA AND MEAL BENEFITS
+================================================================================
+
+12.1 Cafeteria Location
+
+The primary corporate cafeteria is located in Building B, Floor 2.
+
+12.2 Breakfast
+
+Breakfast service operates from 8:00 AM to 10:00 AM Monday through Friday.
+
+12.3 Lunch
+
+Lunch service operates from 12:00 PM to 2:00 PM Monday through Friday.
+
+12.4 Evening Service
+
+Evening snacks and coffee are available from 4:30 PM to 6:00 PM.
+
+12.5 Meal Subsidy
+
+ACME subsidizes 50% of eligible cafeteria meal purchases made using the
+employee digital badge system.
+
+12.6 Dietary Options
+
+The cafeteria provides vegetarian, vegan, gluten-free, and halal options.
+
+Dietary labels are displayed at food stations.
+
+12.7 Food Restrictions
+
+Food and beverages are prohibited in core server rooms and hardware testing
+laboratories except for approved water or coffee arrangements.
+
+12.8 Outside Food
+
+Employees may bring outside food into designated dining areas.
+
+
+================================================================================
+13. TRAVEL AND BUSINESS EXPENSES
+================================================================================
+
+13.1 Business Travel Approval
+
+Business travel must be approved by the appropriate Department Director
+before bookings are made.
+
+13.2 Airfare
+
+Standard economy airfare is reimbursable for normal business travel.
+
+Upgrades generally require exceptional business justification and prior
+approval.
+
+13.3 Hotels
+
+Mid-tier hotel lodging is normally reimbursable.
+
+Luxury accommodations require additional approval.
+
+13.4 Daily Meal Allowance
+
+Employees may receive a business travel meal allowance of up to $75 per day.
+
+13.5 Receipts
+
+Itemized receipts are required for expenses exceeding $25.
+
+6.6 Currency
+
+International expenses should be submitted in the original currency with
+supporting documentation.
+
+13.7 Personal Expenses
+
+Personal entertainment, minibar purchases, leisure activities, and expenses
+for family members are not normally reimbursable.
+
+
+================================================================================
+14. HOME OFFICE AND EQUIPMENT
+================================================================================
+
+14.1 Company Laptop
+
+Employees approved for remote work may receive a company-managed laptop.
+
+14.2 Monitor
+
+Employees whose roles require extended workstation use may request an
+external monitor.
+
+14.3 Ergonomic Equipment
+
+Eligible employees may request ergonomic chairs or other approved ergonomic
+equipment.
+
+14.4 Remote Setup Allowance
+
+Eligible employees may receive a one-time allowance of up to $500 after
+completing 90 days of employment.
+
+14.5 Equipment Return
+
+All company-owned equipment must be returned upon termination or when
+requested by IT.
+
+14.6 Damaged Equipment
+
+Employees should immediately report damaged or malfunctioning equipment to
+the IT service desk.
+
+
+================================================================================
+15. TECHNOLOGY AND IT ASSETS
+================================================================================
+
+15.1 Company Devices
+
+Company laptops, phones, tablets, and other IT equipment are provided for
+authorized business purposes.
+
+15.2 Asset Tags
+
+Employees must not remove company asset labels or modify asset identifiers.
+
+15.3 Software Updates
+
+Company devices must remain connected to approved management systems so that
+security updates can be deployed.
+
+15.4 Antivirus
+
+Company-issued computers must have approved antivirus and endpoint security
+software enabled.
+
+15.5 Disk Encryption
+
+Company laptops must use approved full-disk encryption.
+
+15.6 Lost Devices
+
+Lost or stolen company devices must be reported to the IT service desk and
+security team immediately.
+
+15.7 Equipment Transfers
+
+Employees must not transfer company equipment to another employee without
+IT authorization.
+
+
+================================================================================
+16. INFORMATION SECURITY
+================================================================================
+
+16.1 Sensitive Information
+
+Employees must protect confidential customer information, source code,
+financial records, credentials, employee information, and proprietary
+company information.
+
+16.2 Data Storage
+
+Sensitive company information must be stored only in approved company
+systems.
+
+16.3 Personal Cloud Storage
+
+Employees must not store company source code or sensitive customer data in
+personal cloud services.
+
+Examples include personal Google Drive, Dropbox, OneDrive, or similar
+unapproved services.
+
+16.4 Removable Media
+
+Sensitive data should not be copied to personal USB drives or removable
+storage devices.
+
+16.5 Screen Security
+
+Employees working in public locations should prevent unauthorized people from
+viewing confidential information.
+
+16.6 Clean Desk
+
+Sensitive documents should not be left unattended on desks or in meeting
+rooms.
+
+16.7 Security Incidents
+
+Employees must immediately report suspected security incidents to the
+security operations team.
+
+
+================================================================================
+17. PASSWORD AND AUTHENTICATION POLICY
+================================================================================
+
+17.1 Passwords
+
+Employees must use unique passwords for company accounts.
+
+17.2 Password Sharing
+
+Employees must never share passwords with colleagues, contractors, vendors,
+or managers.
+
+17.3 Multi-Factor Authentication
+
+MFA is required for systems designated as security-sensitive.
+
+17.4 Authentication Applications
+
+Employees should use approved authentication applications or security keys.
+
+17.5 Suspicious Login
+
+Employees who receive unexpected login notifications should report them to
+the security team.
+
+17.6 Credential Theft
+
+Suspected credential compromise must be reported immediately.
+
+
+================================================================================
+18. DATA CLASSIFICATION
+================================================================================
+
+18.1 Public Data
+
+Public information may be shared externally when approved for publication.
+
+18.2 Internal Data
+
+Internal information is intended for authorized employees and approved
+business partners.
+
+18.3 Confidential Data
+
+Confidential information requires additional access controls and must not be
+shared outside approved business channels.
+
+18.4 Restricted Data
+
+Restricted information includes highly sensitive customer, financial,
+security, and personal information.
+
+Access should be limited to authorized personnel.
+
+
+================================================================================
+19. CLOUD STORAGE POLICY
+================================================================================
+
+19.1 Approved Storage
+
+Employees must use company-approved cloud storage systems for business
+documents.
+
+19.2 Personal Accounts
+
+Personal cloud accounts must not be used to store confidential company data.
+
+19.3 File Sharing
+
+Employees should verify recipient permissions before sharing files.
+
+19.4 External Sharing
+
+External file sharing requires an appropriate business purpose and must use
+approved sharing mechanisms.
+
+19.5 Public Links
+
+Employees must not create publicly accessible links for confidential or
+restricted information.
+
+
+================================================================================
+20. SOFTWARE INSTALLATION
+================================================================================
+
+20.1 Approved Applications
+
+Software installed on company devices must be approved by IT or available
+through the company software catalog.
+
+20.2 Unapproved Software
+
+Employees should not install software obtained from unknown websites.
+
+20.3 Open Source
+
+Open-source software may be used for company projects subject to legal,
+security, and engineering approval requirements.
+
+20.4 Administrative Access
+
+Employees should not attempt to bypass endpoint controls or obtain
+unauthorized administrator privileges.
+
+
+================================================================================
+21. PERSONAL DEVICES AND BYOD
+================================================================================
+
+21.1 BYOD Eligibility
+
+Certain roles may be permitted to access limited company resources from
+approved personal devices.
+
+21.2 Security Requirements
+
+Personal devices used for company resources may need screen locks,
+encryption, security software, and mobile-device management.
+
+21.3 Sensitive Data
+
+Sensitive customer data and proprietary source code must not be downloaded
+onto personal devices unless specifically authorized.
+
+21.4 Lost Personal Device
+
+Employees must immediately report loss of an approved personal device that
+may contain company information.
+
+
+================================================================================
+22. COMMUNICATION AND COLLABORATION
+================================================================================
+
+22.1 Collaboration Platforms
+
+Employees should use approved corporate collaboration tools for business
+communication.
+
+22.2 Meeting Etiquette
+
+Participants should join meetings on time and review relevant materials in
+advance.
+
+22.3 Recording Meetings
+
+Meetings must not be recorded without appropriate authorization and notice
+to participants.
+
+22.4 Customer Communication
+
+Customer-facing communications should remain professional and accurate.
+
+22.5 External Communication
+
+Employees should not make commitments on behalf of ACME unless authorized.
+
+
+================================================================================
+23. EMAIL AND MESSAGING
+================================================================================
+
+23.1 Business Email
+
+Company email accounts should be used for business communications.
+
+23.2 Phishing
+
+Employees should be cautious with unexpected attachments, links, payment
+requests, and login pages.
+
+23.3 Suspicious Messages
+
+Suspicious emails should be reported using the company's phishing-reporting
+mechanism.
+
+23.4 Confidential Information
+
+Confidential information should only be transmitted using approved channels.
+
+23.5 Automatic Forwarding
+
+Employees must not automatically forward company email to personal email
+accounts.
+
+
+================================================================================
+24. PROFESSIONAL DEVELOPMENT
+================================================================================
+
+24.1 Learning Opportunities
+
+Employees are encouraged to participate in technical, leadership, and
+professional development programs.
+
+24.2 Learning Platforms
+
+ACME may provide access to online learning platforms, technical libraries,
+certification programs, and instructor-led courses.
+
+24.3 Learning Time
+
+Managers may allocate work time for approved learning activities when
+business schedules permit.
+
+24.4 Development Plans
+
+Employees may maintain individual development plans with their managers.
+
+
+================================================================================
+25. TRAINING AND CERTIFICATIONS
+================================================================================
+
+25.1 Certification Support
+
+ACME may reimburse approved professional certification costs.
+
+25.2 Pre-Approval
+
+Employees should obtain manager approval before registering for
+reimbursable certifications.
+
+25.3 Exam Failure
+
+Certification reimbursement after an unsuccessful attempt may depend on the
+specific program rules.
+
+25.4 Training Completion
+
+Mandatory company training must be completed by the assigned deadline.
+
+25.5 Technical Learning
+
+Employees working in technical roles may be encouraged to maintain current
+knowledge in relevant technologies.
+
+
+================================================================================
+26. PERFORMANCE MANAGEMENT
+================================================================================
+
+26.1 Performance Reviews
+
+Formal performance reviews are normally conducted according to the company's
+annual review cycle.
+
+26.2 Goals
+
+Employees and managers should establish measurable performance objectives.
+
+26.3 Feedback
+
+Managers should provide regular feedback rather than relying exclusively on
+annual reviews.
+
+26.4 Performance Concerns
+
+Employees experiencing performance concerns may receive coaching, additional
+support, or formal performance improvement measures depending on the
+circumstances.
+
+26.5 Documentation
+
+Performance discussions should be documented according to company processes.
+
+
+================================================================================
+27. PROMOTION AND CAREER DEVELOPMENT
+================================================================================
+
+27.1 Career Conversations
+
+Employees are encouraged to discuss career goals with their managers.
+
+27.2 Promotion
+
+Promotion decisions consider demonstrated performance, role expectations,
+business needs, available positions, and organizational requirements.
+
+27.3 Internal Opportunities
+
+Employees may apply for internal positions subject to eligibility and
+managerial processes.
+
+27.4 Skill Development
+
+Employees seeking advancement should work with managers to identify relevant
+skills and experiences.
+
+
+================================================================================
+28. COMPENSATION AND PAYROLL
+================================================================================
+
+28.1 Salary Payments
+
+Employees are paid according to the payroll schedule applicable to their
+country.
+
+28.2 Payslips
+
+Employees can access payslips through the employee self-service portal.
+
+28.3 Payroll Questions
+
+Payroll discrepancies should be reported to the payroll support team.
+
+28.4 Bank Account Changes
+
+Employees should update bank details only through approved HR systems.
+
+Employees should never send banking credentials through ordinary email.
+
+
+================================================================================
+29. BONUS AND INCENTIVE PROGRAMS
+================================================================================
+
+29.1 Annual Bonus
+
+Eligible employees may participate in annual incentive programs.
+
+29.2 Eligibility
+
+Bonus eligibility depends on employment terms, business performance, and
+individual performance.
+
+29.3 Payment Timing
+
+Bonus payment schedules may vary by country and program.
+
+29.4 Discretion
+
+Participation in an incentive program does not guarantee a specific payout.
+
+
+================================================================================
+30. EMPLOYEE REFERRAL PROGRAM
+================================================================================
+
+30.1 Referral Eligibility
+
+Employees may refer qualified candidates for open positions.
+
+30.2 Referral Bonus
+
+Eligible referrals may qualify for a referral bonus subject to program
+requirements.
+
+30.3 Referral Process
+
+Referrals should be submitted through the official employee referral system.
+
+30.4 Conflicts
+
+Employees should disclose relationships with candidates when required.
+
+
+================================================================================
+31. RECRUITMENT AND INTERNAL MOBILITY
+================================================================================
+
+31.1 Internal Applications
+
+Employees may apply for suitable internal positions.
+
+31.2 Manager Discussion
+
+Some internal transfers may require discussion with the employee's current
+manager.
+
+31.3 Candidate Information
+
+Recruitment information must be handled confidentially.
+
+31.4 Interview Participation
+
+Employees participating in interviews should evaluate candidates against
+job-related criteria.
+
+
+================================================================================
+32. CODE OF CONDUCT
+================================================================================
+
+32.1 Integrity
+
+Employees must act honestly and ethically.
+
+32.2 Conflicts of Interest
+
+Employees must disclose actual or potential conflicts of interest.
+
+32.3 Gifts
+
+Employees should follow company rules concerning gifts from customers,
+vendors, and business partners.
+
+32.4 Financial Misconduct
+
+Fraud, theft, bribery, and financial misconduct are prohibited.
+
+32.5 Company Resources
+
+Company resources must not be used for unlawful activities.
+
+
+================================================================================
+33. WORKPLACE RESPECT
+================================================================================
+
+33.1 Respectful Workplace
+
+Employees are expected to treat colleagues, customers, contractors, and
+visitors with professionalism and respect.
+
+33.2 Bullying
+
+Bullying, intimidation, threats, and abusive behavior are not acceptable.
+
+33.3 Conflict Resolution
+
+Employees should attempt to resolve workplace disagreements professionally.
+
+33.4 Reporting
+
+Employees can report workplace concerns to their manager, HR, or designated
+ethics channels.
+
+
+================================================================================
+34. ANTI-HARASSMENT POLICY
+================================================================================
+
+34.1 Prohibited Conduct
+
+Harassment based on protected characteristics is prohibited.
+
+34.2 Sexual Harassment
+
+Unwelcome sexual conduct, comments, or behavior are prohibited.
+
+34.3 Retaliation
+
+Retaliation against employees who raise good-faith concerns is prohibited.
+
+34.4 Investigation
+
+Reported concerns may be investigated according to applicable company
+processes and local law.
+
+
+================================================================================
+35. DIVERSITY AND INCLUSION
+================================================================================
+
+35.1 Inclusive Workplace
+
+ACME seeks to maintain an inclusive workplace where employees can contribute
+and collaborate effectively.
+
+35.2 Equal Opportunity
+
+Employment decisions should be based on job-related qualifications and
+business requirements.
+
+35.3 Accessibility
+
+Employees requiring workplace accommodations should contact Human Resources.
+
+35.4 Employee Communities
+
+Employees may participate in voluntary employee resource groups and
+community initiatives.
+
+
+================================================================================
+36. HEALTH AND SAFETY
+================================================================================
+
+36.1 Workplace Safety
+
+Employees must follow health and safety procedures applicable to their
+location.
+
+36.2 Emergency Exits
+
+Emergency exits must remain clear and accessible.
+
+36.3 Accidents
+
+Workplace accidents should be reported promptly.
+
+36.4 Ergonomics
+
+Employees are encouraged to maintain safe ergonomic workstation setups.
+
+36.5 Remote Safety
+
+Employees working from home should maintain a safe and appropriate workspace.
+
+
+================================================================================
+37. EMERGENCY PROCEDURES
+================================================================================
+
+37.1 Fire
+
+Employees should follow building evacuation procedures during a fire alarm.
+
+37.2 Medical Emergency
+
+Call the appropriate emergency service and notify building security when
+necessary.
+
+37.3 Severe Weather
+
+Employees should follow local emergency instructions.
+
+37.4 Business Continuity
+
+Employees may be instructed to work remotely during certain emergencies.
+
+
+================================================================================
+38. OFFICE ACCESS AND SECURITY
+================================================================================
+
+38.1 Badge Security
+
+Employees must protect their building access badges.
+
+38.2 Tailgating
+
+Employees should not allow unauthorized individuals to follow them through
+secured doors.
+
+38.3 Lost Badge
+
+Lost badges must be reported immediately to building security.
+
+38.4 After-Hours Access
+
+After-hours access may require additional authorization.
+
+
+================================================================================
+39. VISITOR POLICY
+================================================================================
+
+39.1 Visitor Registration
+
+Visitors must register according to local office procedures.
+
+39.2 Visitor Escort
+
+Visitors may require an employee escort in restricted areas.
+
+39.3 Customer Visitors
+
+Customer visitors should be coordinated with the relevant project or
+facility team.
+
+39.4 Confidential Areas
+
+Visitors must not access confidential work areas without authorization.
+
+
+================================================================================
+40. BUSINESS CONTINUITY
+================================================================================
+
+40.1 Continuity Planning
+
+Critical business functions maintain continuity plans for operational
+disruptions.
+
+40.2 Remote Operations
+
+Employees may be instructed to work remotely during emergencies or facility
+closures.
+
+40.3 Communication
+
+Emergency communications should use official company communication channels.
+
+40.4 Recovery
+
+Teams should follow recovery priorities established by business continuity
+plans.
+
+
+================================================================================
+41. EXPENSE REIMBURSEMENT
+================================================================================
+
+41.1 Eligible Expenses
+
+Reasonable business expenses incurred for authorized company activities may
+be reimbursable.
+
+41.2 Approval
+
+Expenses should have the appropriate approval before being incurred when
+required.
+
+41.3 Receipts
+
+Itemized receipts should be retained for reimbursable expenses.
+
+41.4 Submission Deadline
+
+Employees should submit expenses according to the expense system's required
+submission window.
+
+41.5 Personal Expenses
+
+Personal expenses are not reimbursable unless specifically authorized under
+an applicable benefit or program.
+
+
+================================================================================
+42. PROCUREMENT
+================================================================================
+
+42.1 Purchasing
+
+Employees should use approved procurement channels for business purchases.
+
+42.2 Vendor Selection
+
+Vendor selection must follow procurement and compliance requirements.
+
+42.3 Unauthorized Purchases
+
+Employees should not commit company funds without appropriate authority.
+
+42.4 Software Purchases
+
+Software purchases should be reviewed by IT and procurement when required.
+
+
+================================================================================
+43. COMPANY CREDIT CARDS
+================================================================================
+
+43.1 Business Use
+
+Company credit cards are intended for approved business expenses.
+
+43.2 Personal Purchases
+
+Personal purchases are prohibited.
+
+43.3 Receipts
+
+Cardholders must retain receipts and submit expense documentation.
+
+43.4 Lost Card
+
+Lost or stolen company credit cards must be reported immediately.
+
+
+================================================================================
+44. BUSINESS TRAVEL
+================================================================================
+
+44.1 Travel Approval
+
+Business travel requires prior approval from the appropriate Department
+Director.
+
+44.2 Economy Airfare
+
+Standard economy airfare is reimbursable for ordinary business travel.
+
+44.3 Hotel
+
+Mid-tier hotel accommodations are normally reimbursable.
+
+44.4 Ground Transportation
+
+Reasonable business-related taxi, rideshare, train, or rental car expenses
+may be reimbursed.
+
+44.5 Meals
+
+Business travelers may receive up to $75 per day for eligible meal expenses.
+
+44.6 Receipts
+
+Receipts are required for expenses exceeding $25.
+
+44.7 Travel Insurance
+
+Certain international business trips may require company travel insurance.
+
+
+================================================================================
+45. INTERNATIONAL TRAVEL
+================================================================================
+
+45.1 Passport and Visa
+
+Employees are responsible for maintaining required travel documentation.
+
+45.2 Immigration
+
+Employees must comply with immigration requirements for business travel.
+
+45.3 Security
+
+Employees traveling to higher-risk locations may receive additional security
+guidance.
+
+45.4 International Remote Work
+
+Business travel does not automatically authorize employees to work remotely
+from the destination country.
+
+Separate approval may be required.
+
+
+================================================================================
+46. CLIENT-SITE WORK
+================================================================================
+
+46.1 Customer Locations
+
+Employees working at customer locations must follow both ACME policies and
+applicable customer-site requirements.
+
+46.2 Customer Security
+
+Customer security policies may impose additional access restrictions.
+
+46.3 Customer Equipment
+
+Employees must protect customer-provided equipment.
+
+46.4 Confidentiality
+
+Customer information must not be disclosed to unauthorized parties.
+
+
+================================================================================
+47. CONFIDENTIALITY
+================================================================================
+
+47.1 Confidential Information
+
+Employees may have access to customer data, source code, business plans,
+financial information, and proprietary technology.
+
+47.2 Need-to-Know
+
+Access to confidential information should be limited to employees who need
+the information for legitimate business purposes.
+
+47.3 Disclosure
+
+Employees must not disclose confidential information to unauthorized persons.
+
+47.4 External Requests
+
+Requests for confidential company information from external parties should
+be directed to authorized representatives.
+
+
+================================================================================
+48. INTELLECTUAL PROPERTY
+================================================================================
+
+48.1 Company Work Product
+
+Work created by employees as part of their employment may belong to ACME
+subject to applicable agreements and law.
+
+48.2 Source Code
+
+Company source code must be stored in approved repositories.
+
+48.3 Personal Repositories
+
+Employees must not upload proprietary company code to personal GitHub,
+GitLab, or other personal repositories.
+
+48.4 Open Source Contributions
+
+Contributions involving company code or confidential information require
+appropriate authorization.
+
+
+================================================================================
+49. SOCIAL MEDIA
+================================================================================
+
+49.1 Personal Accounts
+
+Employees may maintain personal social media accounts.
+
+49.2 Company Representation
+
+Employees must not imply that personal opinions represent official ACME
+positions unless authorized.
+
+49.3 Confidential Information
+
+Confidential customer information, internal documents, credentials, and
+source code must not be posted publicly.
+
+49.4 Workplace Content
+
+Employees should avoid publishing photographs or information from restricted
+areas without authorization.
+
+
+================================================================================
+50. REMOTE WORK SECURITY
+================================================================================
+
+50.1 Home Network
+
+Employees working remotely should use secure home networks.
+
+50.2 Public Wi-Fi
+
+Employees should avoid accessing sensitive company systems through unsecured
+public Wi-Fi.
+
+50.3 VPN
+
+A company VPN may be required when accessing designated internal systems
+remotely.
+
+50.4 Screen Lock
+
+Employees must lock company devices when stepping away.
+
+50.5 Family Access
+
+Family members must not use company laptops or access company systems.
+
+50.6 Printing
+
+Employees should avoid printing sensitive documents at home unless necessary.
+
+Sensitive printed documents must be securely disposed of.
+
+
+================================================================================
+51. INCIDENT REPORTING
+================================================================================
+
+51.1 Security Incident
+
+Security incidents must be reported immediately through the designated
+security reporting channel.
+
+51.2 Lost Device
+
+A lost laptop or phone should be reported immediately.
+
+51.3 Phishing
+
+Suspicious emails should be reported using the company's phishing mechanism.
+
+51.4 Data Exposure
+
+Employees who accidentally share confidential information must report the
+incident immediately rather than attempting to hide it.
+
+51.5 Reporting Philosophy
+
+Employees are encouraged to report incidents promptly. Early reporting can
+reduce potential impact.
+
+
+================================================================================
+52. PRIVACY
+================================================================================
+
+52.1 Employee Information
+
+Employee personal information should be handled according to applicable
+privacy laws and company requirements.
+
+52.2 Monitoring
+
+Company systems may be monitored for security, compliance, and operational
+purposes subject to applicable law.
+
+52.3 Personal Data
+
+Employees should only access personal information required for legitimate
+business purposes.
+
+52.4 Privacy Questions
+
+Questions regarding personal-data processing should be directed to the
+privacy or legal team.
+
+
+================================================================================
+53. EMPLOYEE RECORDS
+================================================================================
+
+53.1 HR Records
+
+Employee records are maintained in authorized HR systems.
+
+53.2 Personal Information Updates
+
+Employees should keep contact information and emergency contacts current.
+
+53.3 Address Changes
+
+Changes to residential addresses should be updated through the employee
+self-service portal.
+
+53.4 Record Accuracy
+
+Employees should review important HR information and report inaccuracies.
+
+
+================================================================================
+54. RESIGNATION AND NOTICE PERIOD
+================================================================================
+
+54.1 Resignation
+
+Employees who resign should submit their resignation through the approved
+process.
+
+54.2 Notice Period
+
+Notice periods depend on employment contracts and applicable local law.
+
+54.3 Manager Notification
+
+Employees should coordinate transition activities with their manager.
+
+54.4 Leave During Notice
+
+Leave during the notice period may require additional approval.
+
+
+================================================================================
+55. OFFBOARDING
+================================================================================
+
+55.1 Knowledge Transfer
+
+Employees leaving the company should document important responsibilities and
+complete knowledge-transfer activities.
+
+55.2 Access Removal
+
+System access will be removed according to the company's offboarding
+procedures.
+
+55.3 Equipment Return
+
+Company laptops, badges, phones, monitors, and other equipment must be
+returned.
+
+55.4 Documentation
+
+Employees should ensure relevant project documentation is stored in approved
+company systems.
+
+
+================================================================================
+56. RETURN OF COMPANY PROPERTY
+================================================================================
+
+56.1 Required Returns
+
+Employees must return all company-owned equipment upon termination or when
+requested.
+
+56.2 Remote Employees
+
+Remote employees may receive shipping instructions for returning equipment.
+
+56.3 Damaged Items
+
+Employees should report damaged equipment before returning it.
+
+56.4 Missing Equipment
+
+Missing company property may be investigated according to company procedures.
+
+
+================================================================================
+57. FINAL PAYMENTS
+================================================================================
+
+57.1 Final Salary
+
+Final salary payments follow applicable payroll schedules and local law.
+
+57.2 Unused Leave
+
+Treatment of unused leave depends on local law and employment terms.
+
+57.3 Expense Claims
+
+Outstanding approved business expenses should be submitted before the
+employee's final working day when possible.
+
+57.4 Benefits
+
+Benefit termination or continuation depends on the applicable plan and local
+requirements.
+
+
+
+================================================================================
+END OF DOCUMENT
+================================================================================
